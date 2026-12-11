@@ -1,0 +1,13 @@
+# macOS
+.DS_Store
+
+# GitHub Pages 打包目录
+_site/
+
+# 原 Astro 工程归档（本地保留，不入库）
+_archive-astro/
+
+# 日志 / 环境变量
+*.log
+.env
+.env.production
